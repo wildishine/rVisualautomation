@@ -1,0 +1,28 @@
+<RCC>
+    <qresource prefix="/VisualAutomation">
+        <file>ui/main.qml</file>
+        <file>ui/Test.qml</file>
+        <file>ui/chat/ChatPanel.qml</file>
+        <file>ui/components/ActionButton.qml</file>
+        <file>ui/components/CenterConsole.qml</file>
+        <file>ui/components/ConsoleButton.qml</file>
+        <file>ui/components/EmbossedLine.qml</file>
+        <file>ui/components/FaderSlider.qml</file>
+        <file>ui/components/MediaItem.qml</file>
+        <file>ui/components/MixerStrip.qml</file>
+        <file>ui/components/PlaylistItem.qml</file>
+        <file>ui/components/SelectorBar.qml</file>
+        <file>ui/components/SelectorButton.qml</file>
+        <file>ui/components/SidebarLeft.qml</file>
+        <file>ui/components/SidebarRight.qml</file>
+        <file>ui/components/SkeuoButton.qml</file>
+        <file>ui/components/SkeuoPanel.qml</file>
+        <file>ui/components/StatusIndicator.qml</file>
+        <file>ui/components/AutomationLogDelegate.qml</file>
+        <file>ui/components/VerticalTabButton.qml</file>
+        <file>ui/components/VideoMonitor.qml</file>
+        <file>ui/components/VolumeMeter.qml</file>
+        <file>ui/styles/StyleLib.qml</file>
+        <file>ui/styles/qmldir</file>
+    </qresource>
+</RCC>
